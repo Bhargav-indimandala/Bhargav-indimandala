@@ -1,6 +1,6 @@
 ## 🌐 Connect with Me  
 
-[![Portfolio](https://img.shields.io/badge/🌍%20Portfolio-View-blue?style=for-the-badge)](https://bhargav-indimandala.github.io/Bhargavportfolio/)  
+[![Portfolio](https://img.shields.io/badge/🌍%20Portfolio-View-blue?style=for-the-badge)](https://bhargavportfolio18.netlify.app/)  
 [![LinkedIn](https://img.shields.io/badge/🔗%20LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bhargav-indimandala-9718b0324)  
 [![Email](https://img.shields.io/badge/📧%20Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:bhargavchowdhary18@gmail.com)  
 [![GitHub](https://img.shields.io/badge/🐙%20GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/Bhargav-indimandala)  
